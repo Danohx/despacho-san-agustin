@@ -1,0 +1,139 @@
+.hero {
+  position: relative;
+  min-height: 65vh;
+  display: flex;
+  align-items: center;
+  background: var(--navy-deep);
+  overflow: hidden;
+  padding: 80px 0;
+}
+
+.bgImage {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1.5s ease-in-out;
+  z-index: 1;
+}
+
+.bgImage.active {
+  opacity: 1;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(7, 22, 41, 0.95) 0%,
+    rgba(7, 22, 41, 0.7) 45%,
+    rgba(7, 22, 41, 0.1) 100%
+  );
+  z-index: 2;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  padding: 0 24px;
+}
+
+.content {
+  max-width: 650px;
+  padding: 40px 0;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-style: italic;
+  color: var(--white);
+  margin-bottom: 8px;
+  line-height: 1.1;
+  font-size: clamp(48px, 6vw, 76px);
+}
+
+.titleBold {
+  font-style: normal;
+  font-weight: 700;
+  color: var(--gold);
+  display: block;
+}
+
+.rule {
+  width: 80px;
+  height: 2px;
+  background: var(--gold);
+  margin: 32px 0;
+}
+
+.desc {
+  font-weight: 300;
+  line-height: 1.8;
+  color: var(--text-body);
+  font-size: 18px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 48px;
+}
+
+.btnPrimary {
+  background: linear-gradient(135deg, var(--gold), #a8893a);
+  color: var(--navy-deep);
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 13px 28px;
+  border-radius: 4px;
+  font-size: 13px;
+  transition: var(--trans);
+  border: none;
+  cursor: pointer;
+}
+.btnPrimary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(201, 168, 76, 0.45);
+}
+
+.btnOutline {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: var(--white);
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 13px 28px;
+  border-radius: 4px;
+  font-size: 13px;
+  transition: var(--trans);
+  cursor: pointer;
+}
+.btnOutline:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+@media (max-width: 1023px) {
+  .overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(7, 22, 41, 0.8) 0%,
+      rgba(7, 22, 41, 0.95) 100%
+    );
+  }
+  .actions {
+    flex-direction: column;
+  }
+  .btnPrimary,
+  .btnOutline {
+    text-align: center;
+  }
+}

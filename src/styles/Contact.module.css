@@ -1,0 +1,553 @@
+.contact {
+  background: var(--navy-deep);
+  border-top: 1px solid var(--border);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  display: grid;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.025),
+    rgba(255, 255, 255, 0.01)
+  );
+  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.22);
+}
+
+.infoPanel {
+  background:
+    linear-gradient(135deg, rgba(201, 168, 76, 0.08), rgba(201, 168, 76, 0.02)),
+    var(--navy);
+  border-right: 1px solid var(--border);
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--gold);
+  letter-spacing: 3px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.eyebrow::before {
+  content: "";
+  display: block;
+  width: 32px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.infoTitle {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1.12;
+  margin-bottom: 16px;
+}
+
+.infoText {
+  color: var(--text-body);
+  line-height: 1.75;
+  margin-bottom: 26px;
+  max-width: 420px;
+}
+
+.infoList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 0;
+}
+
+.infoItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--white);
+  line-height: 1.5;
+}
+
+.iconBox {
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(201, 168, 76, 0.16);
+  font-size: 18px;
+}
+
+.hours {
+  padding-top: 20px;
+  border-top: 1px solid rgba(201, 168, 76, 0.14);
+}
+
+.hoursTitle {
+  font-family: var(--font-serif);
+  color: var(--white);
+  font-size: 22px;
+  margin-bottom: 14px;
+}
+
+.hoursList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hoursRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  color: var(--text-body);
+  line-height: 1.7;
+}
+
+.formPanel {
+  background: rgba(255, 255, 255, 0.015);
+}
+
+.formIntro {
+  margin-bottom: 18px;
+}
+
+.formEyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+
+.formTitle {
+  font-family: var(--font-serif);
+  color: var(--white);
+  font-size: 30px;
+  line-height: 1.15;
+  margin-bottom: 10px;
+}
+
+.formText {
+  color: var(--text-body);
+  line-height: 1.7;
+  margin-bottom: 0;
+  max-width: 680px;
+}
+
+.inlineWhatsapp {
+  color: var(--gold);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.inlineWhatsapp:hover {
+  text-decoration: underline;
+}
+
+.form {
+  width: 100%;
+}
+
+.row {
+  display: grid;
+  gap: 18px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.field label {
+  color: var(--white);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  border: 1px solid rgba(201, 168, 76, 0.18);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--white);
+  border-radius: 12px;
+  padding: 15px 17px;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  outline: none;
+  transition:
+    border-color var(--trans),
+    background var(--trans),
+    box-shadow var(--trans),
+    transform var(--trans);
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: var(--text-muted);
+}
+
+.field select {
+  appearance: none;
+}
+
+.field option {
+  color: #111;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: var(--gold);
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 0 0 4px rgba(201, 168, 76, 0.08);
+}
+
+.field textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+.submitButton,
+.whatsappButton {
+  min-width: 190px;
+  border-radius: 12px;
+  padding: 14px 20px;
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none;
+  transition:
+    transform var(--trans),
+    opacity var(--trans),
+    border-color var(--trans),
+    background var(--trans);
+}
+
+.submitButton {
+  border: none;
+  cursor: pointer;
+  background: var(--gold);
+  color: #111;
+}
+
+.submitButton:hover {
+  transform: translateY(-2px);
+  opacity: 0.96;
+}
+
+.whatsappButton {
+  border: 1px solid rgba(201, 168, 76, 0.2);
+  background: rgba(255, 255, 255, 0.035);
+  color: var(--white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.whatsappButton:hover {
+  transform: translateY(-2px);
+  border-color: rgba(201, 168, 76, 0.4);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+/* ===== MÓVIL PEQUEÑO (< 375px) ===== */
+@media (max-width: 374px) {
+  .contact {
+    padding: 52px 16px;
+  }
+
+  .card {
+    grid-template-columns: 1fr;
+    border-radius: 18px;
+  }
+
+  .infoPanel,
+  .formPanel {
+    padding: 24px 20px;
+  }
+
+  .infoPanel {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .infoTitle {
+    font-size: 26px;
+  }
+
+  .infoText,
+  .infoItem,
+  .hoursRow,
+  .formText {
+    font-size: 13px;
+  }
+
+  .formTitle {
+    font-size: 24px;
+  }
+
+  .field input,
+  .field select,
+  .field textarea {
+    font-size: 14px;
+    padding: 13px 14px;
+  }
+
+  .field textarea {
+    min-height: 110px;
+  }
+
+  .hoursTitle {
+    font-size: 18px;
+  }
+
+  .row {
+    grid-template-columns: 1fr;
+  }
+
+  .hoursRow {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .submitButton,
+  .whatsappButton {
+    width: 100%;
+    min-width: unset;
+    font-size: 14px;
+    padding: 14px 18px;
+  }
+}
+
+/* ===== MÓVIL MEDIO (375px – 719px) ===== */
+@media (min-width: 375px) and (max-width: 719px) {
+  .contact {
+    padding: 64px 20px;
+  }
+
+  .card {
+    grid-template-columns: 1fr;
+    border-radius: 20px;
+  }
+
+  .infoPanel,
+  .formPanel {
+    padding: 28px 24px;
+  }
+
+  .infoPanel {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .infoTitle {
+    font-size: 30px;
+  }
+
+  .infoText,
+  .infoItem,
+  .hoursRow,
+  .formText {
+    font-size: 14px;
+  }
+
+  .formTitle {
+    font-size: 26px;
+  }
+
+  .field input,
+  .field select,
+  .field textarea {
+    font-size: 15px;
+  }
+
+  .field textarea {
+    min-height: 115px;
+  }
+
+  .row {
+    grid-template-columns: 1fr;
+  }
+
+  .hoursRow {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .submitButton,
+  .whatsappButton {
+    width: 100%;
+    min-width: unset;
+    font-size: 15px;
+  }
+}
+
+/* ===== SMARTPHONE GRANDE / TABLET (720px – 1023px) ===== */
+@media (min-width: 720px) and (max-width: 1023px) {
+  .contact {
+    padding: 80px 32px;
+  }
+
+  .card {
+    grid-template-columns: 1fr;
+  }
+
+  .infoPanel,
+  .formPanel {
+    padding: 34px 30px;
+  }
+
+  .infoPanel {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .infoTitle {
+    font-size: 34px;
+  }
+
+  .infoText,
+  .formText {
+    font-size: 15px;
+  }
+
+  .formTitle {
+    font-size: 28px;
+  }
+
+  .row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ===== PORTÁTIL / DESKTOP (1024px – 1919px) ===== */
+@media (min-width: 1024px) and (max-width: 1919px) {
+  .contact {
+    padding: 96px 24px;
+  }
+
+  .card {
+    grid-template-columns: 380px 1fr;
+  }
+
+  .infoPanel,
+  .formPanel {
+    padding: 32px 28px;
+  }
+
+  .infoTitle {
+    font-size: 38px;
+  }
+
+  .infoText {
+    font-size: 16px;
+  }
+
+  .infoItem {
+    font-size: 15px;
+  }
+
+  .formTitle {
+    font-size: 34px;
+  }
+
+  .field label,
+  .field input,
+  .field select,
+  .field textarea {
+    font-size: 15px;
+  }
+
+  .field select option {
+    font-size: 13px;
+  }
+
+  .row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ===== ESCRITORIO GRANDE (>= 1920px) ===== */
+@media (min-width: 1920px) {
+  .contact {
+    padding: 120px 80px;
+  }
+
+  .container {
+    max-width: 1500px;
+  }
+
+  .card {
+    grid-template-columns: 440px 1fr;
+    border-radius: 28px;
+  }
+
+  .infoPanel,
+  .formPanel {
+    padding: 46px 42px;
+  }
+
+  .infoTitle {
+    font-size: 46px;
+  }
+
+  .infoText {
+    font-size: 18px;
+  }
+
+  .infoItem {
+    font-size: 17px;
+  }
+
+  .formTitle {
+    font-size: 40px;
+  }
+
+  .field label {
+    font-size: 15px;
+  }
+
+  .field input,
+  .field select,
+  .field textarea {
+    padding: 16px 20px;
+    font-size: 16px;
+  }
+
+  .field textarea {
+    min-height: 132px;
+  }
+
+  .row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .submitButton,
+  .whatsappButton {
+    padding: 16px 26px;
+    font-size: 16px;
+  }
+}
